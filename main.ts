@@ -1,4 +1,6 @@
 // A dying laptop's funniest last line.
+// Short on purpose: forty tabs, zero saves, and a eulogy that
+// doubles as a confession — unsaved to the very end.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
