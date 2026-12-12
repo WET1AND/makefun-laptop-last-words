@@ -11,6 +11,8 @@ const line =
   "Final update: I'm closing all 47 tabs, including the one that's been playing music since Tuesday. I won't say which.";
 if (line.length > 120) throw new Error("entry too long: " + line.length);
 
+// Short on purpose: a dying laptop would not write an essay,
+// it would spend its last percent of battery on one last secret.
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
 console.log(line.length, line);
